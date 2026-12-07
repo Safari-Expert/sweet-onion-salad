@@ -1,6 +1,6 @@
 {
   "name": "onion-growth",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "mcpServers": {
     "onion-growth": { "httpUrl": "https://app.oniongrowth.com/mcp" }
   },
