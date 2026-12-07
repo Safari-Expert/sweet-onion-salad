@@ -1,0 +1,8 @@
+{
+  "name": "onion-growth",
+  "version": "0.2.0",
+  "mcpServers": {
+    "onion-growth": { "httpUrl": "https://app.oniongrowth.com/mcp" }
+  },
+  "contextFileName": "skills/onion-growth-skill/SKILL.md"
+}

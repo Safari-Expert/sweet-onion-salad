@@ -1,0 +1,12 @@
+{
+  "name": "onion-growth",
+  "interface": { "displayName": "Onion Growth" },
+  "plugins": [
+    {
+      "name": "onion-growth",
+      "source": { "source": "local", "path": "./onion-growth-codex" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

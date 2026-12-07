@@ -1,0 +1,8 @@
+{
+  "name": "onion-growth",
+  "version": "0.2.0",
+  "description": "Work with Onion Growth leads, campaigns, outreach, AI Jobs and the Blog Calendar.",
+  "author": { "name": "Safari-Expert" },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}

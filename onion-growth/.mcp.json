@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "onion-growth": {
+      "type": "http",
+      "url": "https://app.oniongrowth.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "onion-growth",
+  "owner": { "name": "Safari-Expert" },
+  "plugins": [
+    {
+      "name": "onion-growth",
+      "description": "Work with your connected Onion Growth project.",
+      "source": "./onion-growth"
+    }
+  ]
+}

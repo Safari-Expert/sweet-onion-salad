@@ -1,0 +1,4 @@
+interface:
+  display_name: "Onion Growth"
+  short_description: "Manage Onion Growth CRM, AI Jobs, and blog settings"
+  default_prompt: "Use $onion-growth-skill to operate my Onion Growth workspace or manage its AI Jobs and GitHub blog settings."
